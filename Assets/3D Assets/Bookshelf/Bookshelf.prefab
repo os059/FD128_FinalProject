@@ -71,5 +71,64 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a5967e8a3f324e84c86de8a8fc379521, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -156164190253886811}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a5967e8a3f324e84c86de8a8fc379521, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -8149026486553620387}
   m_SourcePrefab: {fileID: 100100000, guid: a5967e8a3f324e84c86de8a8fc379521, type: 3}
+--- !u!1 &2919413752338745951 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a5967e8a3f324e84c86de8a8fc379521, type: 3}
+  m_PrefabInstance: {fileID: 2612860220464412430}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &-156164190253886811
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2919413752338745951}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 1
+--- !u!65 &-8149026486553620387
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2919413752338745951}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.8039962, y: 0.43761668, z: 1.177087}
+  m_Center: {x: -0.0018527267, y: -0.007319873, z: 0.59451246}
