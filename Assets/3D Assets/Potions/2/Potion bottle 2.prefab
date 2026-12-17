@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1001 &3121100172918869157
+--- !u!1001 &2879758332668045749
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -8,51 +8,51 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: -8679921383154817045, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.986
+      value: -5.277
       objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: -8679921383154817045, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.061
+      value: 0.721
       objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: -8679921383154817045, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.624
+      value: -3.933
       objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: -8679921383154817045, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7071068
+      value: 0.6700007
       objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: -8679921383154817045, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.7071068
+      value: -0.6700007
       objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: -8679921383154817045, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: 0.22605114
       objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: -8679921383154817045, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0.22605109
       objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: -8679921383154817045, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: -90
       objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: -8679921383154817045, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: -8679921383154817045, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 37.288
       objectReference: {fileID: 0}
-    - target: {fileID: -7511558181221131132, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: -7511558181221131132, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: cfbd10a5d5d78a84087b390f6031f80b, type: 2}
-    - target: {fileID: 919132149155446097, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+    - target: {fileID: 919132149155446097, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
       propertyPath: m_Name
       value: Potion bottle 2
       objectReference: {fileID: 0}
@@ -60,4 +60,4 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 01e1608cc77cf0c42afd04633c3caf7d, type: 3}
+  m_SourcePrefab: {fileID: 100100000, guid: cf7d24ff4f5f9b4488e6c42c4c9e4196, type: 3}
