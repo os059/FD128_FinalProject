@@ -3,11 +3,8 @@ using UnityEngine;
 public class QuitApplication : MonoBehaviour
 {
 
-    void Update()
+    public void QuitGame()
     {
-        if (Input.GetKey(KeyCode.E))
-        {
-            Application.Quit();
-        }
+        Application.Quit();
     }
 }
