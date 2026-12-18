@@ -237,7 +237,7 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_HighlightedColor: {r: 1, g: 0.5882353, b: 0.8705883, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
@@ -1087,6 +1087,7 @@ GameObject:
   - component: {fileID: 330585545}
   - component: {fileID: 330585544}
   - component: {fileID: 330585547}
+  - component: {fileID: 330585548}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1161,13 +1162,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.7197868, y: -0, z: -0, w: 0.6941952}
-  m_LocalPosition: {x: -5.06, y: 8.54, z: -1.21}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0.021983135, y: -0, z: -0, w: 0.99975836}
+  m_LocalPosition: {x: 0.5657894, y: 1.28, z: -0.12}
+  m_LocalScale: {x: 1.9975629, y: 1.9975629, z: 1.9975629}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 92.074005, y: 0, z: 0}
+  m_Father: {fileID: 562029691}
+  m_LocalEulerAnglesHint: {x: -2.519, y: 0, z: 0}
 --- !u!114 &330585547
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1212,6 +1213,20 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &330585548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330585543}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790b3837eb16df24eb67216b17f662f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraRotation
+  sensitivityX: 2
+  sensitivityY: 0
 --- !u!1001 &380997817
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1959,7 +1974,8 @@ Transform:
   m_LocalPosition: {x: -5.34324, y: 0.27, z: -2.03041}
   m_LocalScale: {x: 0.50061, y: 0.50061, z: 0.50061}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 330585546}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!54 &562029692
@@ -6791,16 +6807,15 @@ PrefabInstance:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 330585546}
   - {fileID: 1037740167}
   - {fileID: 800443234}
   - {fileID: 410087041}
   - {fileID: 832575519}
+  - {fileID: 562029691}
   - {fileID: 8055290721074913642}
   - {fileID: 423720694}
   - {fileID: 1377031754}
   - {fileID: 625108653}
-  - {fileID: 562029691}
   - {fileID: 1531835120}
   - {fileID: 554373972}
   - {fileID: 1048796117}
